@@ -46,12 +46,6 @@ These changes improved generalization and reduced overfitting significantly.
 
 ---
 
-## 🖼️ Sample Images
-
-![Sample Rice Images](https://upload.wikimedia.org/wikipedia/commons/6/6f/Brown_rice_white_rice.jpg)
-
----
-
 ## 📊 Results
 
 - **Final Training Accuracy**: 100%
